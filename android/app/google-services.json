@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "300633355214",
+    "project_id": "ojastest-35b0f",
+    "storage_bucket": "ojastest-35b0f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300633355214:android:fab6f23d970061549c719f",
+        "android_client_info": {
+          "package_name": "com.testadda.ojas.test_equcation_adda"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWhFUn-9GL3qRNXkPoEjLy0ng9eprUKa0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
